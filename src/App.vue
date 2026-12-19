@@ -1,46 +1,37 @@
-<script setup lang="ts">
-
+<script setup>
+import { RouterLink, RouterView } from 'vue-router';
 </script>
 
 <template>
   <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
+    <h1>Cinémathèque</h1>
 
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
+    <!-- menu de navigation de l'application -->
+    <nav>
+      <p>
+        <RouterLink :to="{ name: 'accueil' }">
+          Accueil
+        </RouterLink>
+      </p>
+
+      <p>
+        <RouterLink :to="{ name: 'catalogue' }">
+          Catalogue
+        </RouterLink>
+      </p>
+
+      <p>
+        <RouterLink :to="{ name: 'film-nouveau' }">
+          Ajouter un film
+        </RouterLink>
+      </p>
+
+    </nav>
   </header>
 
   <main>
-    <TheWelcome />
+    <!--  le composant correspondant à l'URL courante est injecté/affiché dynamiquement
+      à la place de <RouterView /> -->
+    <RouterView />
   </main>
 </template>
-
-<style scoped>
-header {
-  line-height: 1.5;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-}
-</style>

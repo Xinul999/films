@@ -1,0 +1,86 @@
+openapi: 3.0.3
+info:
+  title: API Cinémathèque
+  description: API REST permettant de lister et supprimer des films.
+  version: 1.0.0
+  license:
+    name: Apache 2.0
+    url: https://apache.org
+
+servers:
+  - url: http://127.0.0.1:4010
+    description: Serveur de simulation local Prism
+
+# API publique sans authentification
+security: []
+
+paths:
+  /films:
+    get:
+      summary: Récupère la liste de tous les films
+      operationId: getFilms
+      responses:
+        '200':
+          description: Liste des films récupérée avec succès
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Film'
+              example:
+                - id: 1
+                  titre: "La Grande Vadrouille"
+                  annee: 1966
+                  genre: "Comédie"
+                - id: 2
+                  titre: "Blade Runner"
+                  annee: 1982
+                  genre: "Science-fiction"
+                - id: 3
+                  titre: "Le Voyage de Chihiro"
+                  annee: 2001
+                  genre: "Animation"
+        '400':
+          description: Requête invalide
+
+  /films/{id}:
+    delete:
+      summary: Supprime un film par son identifiant
+      operationId: deleteFilm
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Identifiant numérique du film à supprimer
+          schema:
+            type: integer
+            example: 1
+      responses:
+        '204':
+          description: Film supprimé avec succès (aucun contenu renvoyé)
+        '404':
+          description: Film non trouvé
+
+components:
+  schemas:
+    Film:
+      type: object
+      required:
+        - id
+        - titre
+        - annee
+        - genre
+      properties:
+        id:
+          type: integer
+          example: 1
+        titre:
+          type: string
+          example: "La Grande Vadrouille"
+        annee:
+          type: integer
+          example: 1966
+        genre:
+          type: string
+          example: "Comédie"
