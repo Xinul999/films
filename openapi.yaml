@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: API Cinémathèque
-  description: API REST permettant de lister et supprimer des films.
+  description: API REST permettant de lister, consulter et supprimer des films.
   version: 1.0.0
   license:
     name: Apache 2.0
@@ -43,22 +43,93 @@ paths:
                   genre: "Animation"
         '400':
           description: Requête invalide
-
-  /films/{id}:
+  /films/1:
+    get:
+      summary: Consulter le film la Grande Vadrouille
+      operationId: getFilm1
+      responses:
+        '200':
+          description: Film trouvé
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Film'
+              example:
+                id: 1
+                titre: "La Grande Vadrouille"
+                annee: 1966
+                genre: "Comédie"
     delete:
-      summary: Supprime un film par son identifiant
-      operationId: deleteFilm
-      parameters:
-        - name: id
-          in: path
-          required: true
-          description: Identifiant numérique du film à supprimer
-          schema:
-            type: integer
-            example: 1
+      summary: Supprimer le film la Grande Vadrouille
+      operationId: deleteFilm1
       responses:
         '204':
-          description: Film supprimé avec succès (aucun contenu renvoyé)
+          description: Le film Grande Vadrouille a été supprimé avec succès
+
+  /films/2:
+    get:
+      summary: Consulter le film Blade Runner
+      operationId: getFilm2
+      responses:
+        '200':
+          description: Film trouvé
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Film'
+              example:
+                id: 2
+                titre: "Blade Runner"
+                annee: 1982
+                genre: "Science-fiction"
+    delete:
+      summary: Supprimer le film Blade Runner
+      operationId: deleteFilm2
+      responses:
+        '204':
+          description: Le film Blade Runner a été supprimé avec succès
+
+  /films/3:
+    get:
+      summary: Consulter le film le Voyage de Chihiro
+      operationId: getFilm3
+      responses:
+        '200':
+          description: Le Voyage de Chihiro trouvé
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Film'
+              example:
+                id: 3
+                titre: "Le Voyage de Chihiro"
+                annee: 2001
+                genre: "Animation"
+    delete:
+      summary: Supprimer le film le Voyage de Chihiro
+      operationId: deleteFilm3
+      responses:
+        '204':
+          description: Le film le Voyage de Chihiro a été supprimé avec succès
+
+  /films/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        description: Identifiant numérique du film
+        schema:
+          type: integer
+    get:
+      summary: Film inexistant
+      operationId: getFilmInconnu
+      responses:
+        '404':
+          description: Film non trouvé
+    delete:
+      summary: Film inexistant
+      operationId: deleteFilmInconnu
+      responses:
         '404':
           description: Film non trouvé
 

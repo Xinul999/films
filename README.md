@@ -40,3 +40,6 @@ npm run dev
 ```sh
 npm run build
 ```
+
+## doc orval
+https://orval.dev/docs/guides/vue-query/
