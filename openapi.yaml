@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: API Cinémathèque
-  description: API REST permettant de lister, consulter et supprimer des films.
+  description: API REST permettant de lister, consulter, supprimer et ajouter des films.
   version: 1.0.0
   license:
     name: Apache 2.0
@@ -9,16 +9,55 @@ info:
 
 servers:
   - url: http://127.0.0.1:4010
-    description: Serveur de simulation local Prism
+    description: |
+       Serveur de simulation local Prism
+       Listes des opérations disponibles
+         * Récupère la liste de tous les films
+         * Supprime un film par son identifiant
+         * Ajouter un nouveau film
+         * Modifier un film existant
+         * Lister tous les genres de films disponibles
+         * Filtrer les films pour un genre donnée
+       Propriétés des films
+         * id: Identifiant unique du film
+         * titre: Titre du film
+         * annee: Année de sortie du film
+         * genre: Genre du film
 
 # API publique sans authentification
 security: []
 
 paths:
   /films:
+    post:
+      summary: Ajouter un nouveau film
+      operationId: AjouterFilm
+      requestBody:
+        description: Requête pour ajouter un nouveau film
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Film'
+      responses:
+        '201':
+          description: Film ajouté avec succès
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Film'
+        '400':
+          description: Requête invalide
     get:
       summary: Récupère la liste de tous les films
       operationId: getFilms
+      parameters:
+        - name: genre
+          in: query
+          required: false
+          description: Genre du film à trouver
+          schema:
+            type: string
+            example: Comédie
       responses:
         '200':
           description: Liste des films récupérée avec succès
@@ -43,95 +82,92 @@ paths:
                   genre: "Animation"
         '400':
           description: Requête invalide
-  /films/1:
-    get:
-      summary: Consulter le film la Grande Vadrouille
-      operationId: getFilm1
-      responses:
-        '200':
-          description: Film trouvé
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Film'
-              example:
-                id: 1
-                titre: "La Grande Vadrouille"
-                annee: 1966
-                genre: "Comédie"
-    delete:
-      summary: Supprimer le film la Grande Vadrouille
-      operationId: deleteFilm1
-      responses:
-        '204':
-          description: Le film Grande Vadrouille a été supprimé avec succès
-
-  /films/2:
-    get:
-      summary: Consulter le film Blade Runner
-      operationId: getFilm2
-      responses:
-        '200':
-          description: Film trouvé
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Film'
-              example:
-                id: 2
-                titre: "Blade Runner"
-                annee: 1982
-                genre: "Science-fiction"
-    delete:
-      summary: Supprimer le film Blade Runner
-      operationId: deleteFilm2
-      responses:
-        '204':
-          description: Le film Blade Runner a été supprimé avec succès
-
-  /films/3:
-    get:
-      summary: Consulter le film le Voyage de Chihiro
-      operationId: getFilm3
-      responses:
-        '200':
-          description: Le Voyage de Chihiro trouvé
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Film'
-              example:
-                id: 3
-                titre: "Le Voyage de Chihiro"
-                annee: 2001
-                genre: "Animation"
-    delete:
-      summary: Supprimer le film le Voyage de Chihiro
-      operationId: deleteFilm3
-      responses:
-        '204':
-          description: Le film le Voyage de Chihiro a été supprimé avec succès
 
   /films/{id}:
-    parameters:
-      - name: id
-        in: path
-        required: true
-        description: Identifiant numérique du film
-        schema:
-          type: integer
-    get:
-      summary: Film inexistant
-      operationId: getFilmInconnu
-      responses:
-        '404':
-          description: Film non trouvé
     delete:
-      summary: Film inexistant
-      operationId: deleteFilmInconnu
+      summary: Supprime un film par son identifiant
+      operationId: deleteFilm
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Identifiant numérique du film à supprimer
+          schema:
+            type: integer
+            example: 1
       responses:
+        '204':
+          description: Film supprimé avec succès (aucun contenu renvoyé)
         '404':
           description: Film non trouvé
+    get:
+      summary: Consulter un film par son identifiant
+      operationId: getFilm
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Identifiant numérique du film à voir
+          schema:
+            type: integer
+            example: 1
+      responses:
+        '200':
+          description: Film trouvé
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Film'
+        '404':
+          description: Film non trouvé
+    put:
+      summary: Modifier un film existant
+      operationId: ModifierFilm
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Identifiant numérique du film à modifier
+          schema:
+            type: integer
+            example: 1
+      requestBody:
+        description: Requête pour modifier un nouveau film
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Film'
+      responses:
+        '200':
+          description: Film modifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Film'
+
+  /genres:
+    get:
+      summary: Affichier la liste des genres
+      operationId: getGenres
+      responses:
+        '200':
+          description: Liste des films récupérée avec succès
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Genre'
+              example:
+                - id: 1
+                  genre: "Comédie"
+                - id: 2
+                  genre: "Science-fiction"
+                - id: 3
+                  genre: "Animation"
+        '400':
+          description: Requête invalide
 
 components:
   schemas:
@@ -146,12 +182,25 @@ components:
         id:
           type: integer
           example: 1
+          readOnly: true
         titre:
           type: string
           example: "La Grande Vadrouille"
         annee:
           type: integer
           example: 1966
+        genre:
+          type: string
+          example: "Comédie"
+    Genre:
+      type: object
+      required:
+        - id
+        - genre
+      properties:
+        id:
+          type: integer
+          example: 1
         genre:
           type: string
           example: "Comédie"

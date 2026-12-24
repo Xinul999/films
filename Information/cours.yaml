@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: API Cinémathèque
-  description: API REST permettant de lister et supprimer des films.
+  description: API REST permettant de lister, consulter, supprimer et ajouter des films.
   version: 1.0.0
   license:
     name: Apache 2.0

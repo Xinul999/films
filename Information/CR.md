@@ -18,7 +18,7 @@ On souhaite réaliser une version de cette application accédant à un serveur q
    | Créer un film                   | POST      | /films               |
    | Mettre à jours un film          | PUT       | /films/{id}          |
    | Supprimer un film               | DELETE    | /films/{id}          |
-   | Lister tout les genres          | GET       | /genres              |
+   | Lister tous les genres          | GET       | /genres              |
    | Filtrer les films pour un genre | GET       | /films?genre={genre} |
 
 3. En déduire une spécification OpenAPI 3.0 de l'interface client-serveur, sous la forme d'un fichier openapi.yaml ; la valider par rapport à la norme.
