@@ -1,11 +1,12 @@
-<script setup lang="ts">
+import { defineStore } from 'pinia'
 
-</script>
+export const useFilmsStore = defineStore('films',{
+    state: () =>({
+        films: undefined
+    }),
+    actions: {
+        async api() {
 
-<template>
-
-</template>
-
-<style scoped>
-
-</style>
+        }
+    }
+})

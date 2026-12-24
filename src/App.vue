@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router';
 </script>
 
@@ -35,3 +35,4 @@ import { RouterLink, RouterView } from 'vue-router';
     <RouterView />
   </main>
 </template>
+<style scoped src="./assets/header.css"></style>
