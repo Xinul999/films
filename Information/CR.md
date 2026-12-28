@@ -23,11 +23,20 @@ On souhaite réaliser une version de cette application accédant à un serveur q
 
 3. En déduire une spécification OpenAPI 3.0 de l'interface client-serveur, sous la forme d'un fichier openapi.yaml ; la valider par rapport à la norme.
 
+   Le fichier openapi.yaml à été repris du cours puis amélioré.
+   Commande : npx @redocly/cli lint openapi.yaml.
+   Voir si il manque des erreurs a recuperer coté serveur 4XX, 5XX
+
 4. Déterminer si l’application a besoin de gérer un état purement client (indépendant de l’état serveur) et commun à plusieurs vues/composants ; justifier à la suite le maintien ou la suppression de Pinia dans la nouvelle version de l’application.
+ Dans l'application il n'y a pas besoin de gérer un état puremement client car il n'y a pas de données qui doivent être stockées localements comme par exemple les préférences utilisateur ou un pannier. Notre application ne gère pas les utilisateurs non plus juste une applications de gestion de films. On peut se passer de la librairie pinia.
 
 5. Créer un nouveau projet Vue avec Vite et s’y placer ; y copier le fichier openapi.yaml et les fichiers source de l’application frontend pure disponible dans le cours.
+   npm create vue@latest .
+   npm install
+   npm run dev
 
 6. Démarrer un serveur simulé Prism à partir de la spécification d’interface (donner la ou les commandes ainsi que les fichiers à éventuellement créer ou modifier).
+ Commande de démarrage serveur prism : npx @stoplight/prism-cli mock openapi.yaml
 
 7. Générer avec Orval des composables TanStack /Vue Query utilisant fetch (donner la ou les commandes, les fichiers à éventuellement créer ou modifier, le nom du ou des fichiers générés).
 
