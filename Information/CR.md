@@ -54,5 +54,5 @@ On souhaite réaliser une version de cette application accédant à un serveur q
 
 Ressource: 
  - https://www.youtube.com/watch?v=V4QIuM0fjCs
- - https://www.youtube.com/watch?v=YJK03LdXwfQ  --> 3 minutes 30 secondes
+ - https://www.youtube.com/watch?v=YJK03LdXwfQ  --> 3 minutes 30 secondes et 7 min 10 sec
  - https://www.youtube.com/watch?v=1LpItQ3vPeQ
