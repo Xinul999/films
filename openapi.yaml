@@ -144,6 +144,8 @@ paths:
                   genre: "Science-fiction"
                 - id: 3
                   genre: "Animation"
+                - id: 4
+                  genre: "Horreur"
         '404':
           description: Genre non trouvé
         'default':
