@@ -101,3 +101,4 @@ Ressource:
  - https://www.youtube.com/watch?v=V4QIuM0fjCs
  - https://www.youtube.com/watch?v=YJK03LdXwfQ  --> 3 minutes 30 secondes et 7 min 10 sec
  - https://www.youtube.com/watch?v=1LpItQ3vPeQ
+ - https://www.senscritique.com/liste/30_films_incontournables_que_je_dois_voir/2644359

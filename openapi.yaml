@@ -180,18 +180,87 @@ components:
               titre: "La Grande Vadrouille"
               annee: 1966
               genre: "Comédie"
+              img: "https://fr.web.img3.acsta.net/c_310_420/pictures/16/06/16/12/01/072037.jpg"
+              synopsis: >-
+                         En 1942, un avion anglais est abattu par les Allemands au-dessus de Paris. Les trois pilotes sautent en parachute et atterrissent dans différents endroits de la capitale.
+                         Ils sont aidés par deux civils français, un chef d'orchestre et un peintre en bâtiment qui acceptent de les mener en zone libre; ils deviennent ainsi, malgré eux, acteurs de la Résistance.
             - id: 2
               titre: "Blade Runner"
               annee: 1982
               genre: "Science-fiction"
+              img: "https://fr.web.img2.acsta.net/c_310_420/pictures/15/09/23/11/37/330370.jpg"
+              synopsis: >-
+                         Dans les dernières années du 20ème siècle, des milliers d'hommes et de femmes partent à la conquête de l'espace, fuyant les mégalopoles devenues insalubres. 
+                         Sur les colonies, une nouvelle race d'esclaves voit le jour : les répliquants, des androïdes que rien ne peut distinguer de l'être humain. Los Angeles, 2019. 
+                         Après avoir massacré un équipage et pris le contrôle d'un vaisseau, les répliquants de type Nexus 6, le modèle le plus perfectionné, sont désormais déclarés 'hors la loi'. 
+                         Quatre d'entre eux parviennent cependant à s'échapper et à s'introduire dans Los Angeles. Un agent d'une unité spéciale, un blade-runner, est chargé de les éliminer. Selon la terminologie officielle, on ne parle pas d'exécution, mais de retrait...
             - id: 3
               titre: "Le Voyage de Chihiro"
               annee: 2001
               genre: "Animation"
+              img: "https://fr.web.img5.acsta.net/c_310_420/medias/nmedia/00/02/36/71/chihiro.jpg"
+              synopsis: >-
+                         Chihiro, une fillette de 10 ans, est en route vers sa nouvelle demeure en compagnie de ses parents. Au cours du voyage, la famille fait une halte dans un parc à thème qui leur paraît délabré. 
+                         Lors de la visite, les parents s’arrêtent dans un des bâtiments pour déguster quelques mets très appétissants, apparus comme par enchantement. Hélas cette nourriture les transforme en porcs. 
+                         Prise de panique, Chihiro s’enfuit et se retrouve seule dans cet univers fantasmagorique ; elle rencontre alors l’énigmatique Haku, son seul allié dans cette terrible épreuve...
             - id: 4
               titre: "Shining"
               annee: 1980
               genre: "Horreur"
+              img: "https://fr.web.img3.acsta.net/c_310_420/pictures/19/09/24/09/25/3228359.jpg"
+              synopsis: >-
+                         Écrivain, Jack Torrance est engagé comme gardien, pendant tout l’hiver, d’un grand hôtel isolé du Colorado – l’Overlook – où il espère surmonter enfin sa panne d’inspiration. Il s’y installe avec sa femme Wendy et son fils Danny, doté d’un don de médium. 
+                         Tandis que Jack n’avance pas dans son livre et que son fils est de plus en plus hanté par des visions terrifiantes, il découvre les terribles secrets de l’hôtel et bascule peu à peu dans une forme de folie meurtrière où il s’en prend à sa propre famille…
+            - id: 5
+              titre: "L'Heure suprême"
+              annee: 1927
+              genre: "Drame"
+              img: "https://fr.web.img3.acsta.net/c_310_420/medias/nmedia/18/65/05/68/19824165.jpg"
+              synopsis: "Diane est orpheline, elle vit avec Nana sa soeur aînée tyrannique et alcoolique. Mais Diane va rencontrer le bonheur dans les bras de Chico Robas, un égoutier. Hélas, la déclaration de la première guerre mondiale va gâcher leur amour naissant."
+            - id: 6
+              titre: "Le Silence des agneaux"
+              annee: 1991
+              genre: "Thriller"
+              img: "https://fr.web.img5.acsta.net/c_310_420/pictures/20/09/07/15/49/4218638.jpg"
+              synopsis: >-
+                         Un psychopathe connu sous le nom de Buffalo Bill sème la terreur dans le Middle West en kidnappant et en assassinant de jeunes femmes. Clarice Starling, une jeune agent du FBI, est chargée d'interroger l'ex-psychiatre Hannibal Lecter. 
+                         Psychopathe redoutablement intelligent et porté sur le cannibalisme, Lecter est capable de lui fournir des informations concernant Buffalo Bill ainsi que son portrait psychologique. Mais il n'accepte de l'aider qu'en échange d'informations sur la vie privée de la jeune femme. 
+                         Entre eux s'établit un lien de fascination et de répulsion.
+            - id: 7
+              titre: "La Liste de Schindler"
+              annee: 1993
+              genre: "Drame"
+              img: "https://fr.web.img4.acsta.net/c_310_420/pictures/19/03/14/10/37/5927961.jpg"
+              synopsis: >-
+                         Evocation des années de guerre d'Oskar Schindler, industriel autrichien rentré à Cracovie en 1939 avec les troupes allemandes. Il va, tout au long de la guerre, protéger des juifs en les faisant travailler dans sa fabrique.
+            - id: 8
+              titre: "Le Parrain"
+              annee: 1972
+              genre: "Drame"
+              img: "https://fr.web.img6.acsta.net/c_310_420/pictures/22/01/14/08/39/1848157.jpg"
+              synopsis: >-
+                         En 1945, à New York, les Corleone sont une des cinq familles de la mafia. Don Vito Corleone, 'parrain' de cette famille, marie sa fille à un bookmaker. Sollozzo, ' parrain' de la famille Tattaglia, propose à Don Vito une association dans le trafic de drogue, mais celui-ci refuse. 
+                         Don Vito est alors pris pour cible lors d'une tentative d'assassinat en pleine rue, mais survit par miracle. Son fils Michael, qui s'était toujours tenu à l'écart des affaires familiales, se porte volontaire pour le venger.
+            - id: 9
+              titre: "Le Seigneur des anneaux"
+              annee: 2001
+              genre: "Fanstastique"
+              img: "https://fr.web.img5.acsta.net/c_310_420/medias/nmedia/00/02/16/27/69218096_af.jpg"
+              synopsis: >-
+                         Les armées de Sauron ont attaqué Minas Tirith, la capitale de Gondor. Jamais ce royaume autrefois puissant n'a eu autant besoin de son roi. Mais Aragorn trouvera-t-il en lui la volonté d'accomplir sa destinée ? Tandis que Gandalf s'efforce de soutenir les forces brisées de Gondor, Théoden exhorte les guerriers de Rohan à se joindre au combat. 
+                         Mais malgré leur courage et leur loyauté, les forces des Hommes ne sont pas de taille à lutter contre les innombrables légions d'ennemis qui s'abattent sur le royaume...
+                         Chaque victoire se paye d'immenses sacrifices. Malgré ses pertes, la Communauté se jette dans la bataille pour la vie, ses membres faisant tout pour détourner l'attention de Sauron afin de donner à Frodon une chance d'accomplir sa quête.
+                         Voyageant à travers les terres ennemies, ce dernier doit se reposer sur Sam et Gollum, tandis que l'Anneau continue de le tenter...
+            - id: 10
+              titre: "Le Hobbit"
+              annee: 2012
+              genre: "Fanstastique"
+              img: "https://fr.web.img5.acsta.net/c_310_420/medias/nmedia/18/93/43/35/20273834.jpg"
+              synopsis: >-
+                         Dans UN VOYAGE INATTENDU, Bilbon Sacquet cherche à reprendre le Royaume perdu des Nains d'Erebor, conquis par le redoutable dragon Smaug. Alors qu'il croise par hasard la route du magicien Gandalf le Gris, Bilbon rejoint une bande de 13 nains dont le chef n'est autre que le légendaire guerrier Thorin Écu-de-Chêne. 
+                         Leur périple les conduit au cœur du Pays Sauvage, où ils devront affronter des Gobelins, des Orques, des Ouargues meurtriers, des Araignées géantes, des Métamorphes et des Sorciers…
+                         Bien qu'ils se destinent à mettre le cap sur l'Est et les terres désertiques du Mont Solitaire, ils doivent d'abord échapper aux tunnels des Gobelins, où Bilbon rencontre la créature qui changera à jamais le cours de sa vie : Gollum.
+                         C'est là qu'avec Gollum, sur les rives d'un lac souterrain, le modeste Bilbon Sacquet non seulement se surprend à faire preuve d'un courage et d'une intelligence inattendus, mais parvient à mettre la main sur le 'précieux' anneau de Gollum qui recèle des pouvoirs cachés… Ce simple anneau d'or est lié au sort de la Terre du Milieu, sans que Bilbon s'en doute encore…
     FilmNotFound:
       description: Film non trouvé
       content:
@@ -219,6 +288,7 @@ components:
         - titre
         - annee
         - genre
+        - img
       properties:
         id:
           type: integer
@@ -233,6 +303,13 @@ components:
         genre:
           type: string
           example: "Comédie"
+        img:
+          type: string
+          example: "https://fr.web.img3.acsta.net/c_310_420/pictures/16/06/16/12/01/072037.jpg"
+        synopsis:
+          type: string
+          description: Résumé du film
+          example: "En 1942, un avion anglais est abattu..."
     Genre:
       type: object
       required:
@@ -244,7 +321,7 @@ components:
           example: 1
         genre:
           type: string
-          enum: ["Comédie", "Science-fiction", "Animation", "Drame", "Horreur"]
+          enum: ["Comédie", "Science-fiction", "Animation", "Drame", "Horreur", "Fanstastique"]
     Error:
       type: object
       required:

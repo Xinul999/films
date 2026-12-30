@@ -14,12 +14,33 @@ defineEmits<{
 <template>
   <ul>
     <li v-for="film in films" :key="film.id">
-      <strong>{{ film.titre }}</strong>
-      ({{ film.annee }}) — {{ film.genre }}
+      <article>
+        <div class="film-liste">
+          <figure>
+            <RouterLink :to="{ name: 'film-details', params: { id: film.id } }">
+              <img :src="film.img" :alt="film.titre" />
+            </RouterLink>
+          </figure>
+          <div class="film-info">
+            <h2>{{ film.titre }}</h2>
+            <p>{{film.genre}}</p>
+            <p>{{film.annee}}</p>
+          </div>
+        </div>
+        <div class="film-info">
+          <h3>Information</h3>
+          <p>{{film.synopsis}}</p>
+        </div>
+      </article>
     </li>
   </ul>
 </template>
 
 <style scoped>
+
+img{
+  width: var(--small-img-width);
+  height: var(--small-img-height);
+}
 
 </style>

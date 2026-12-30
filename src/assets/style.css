@@ -8,4 +8,46 @@
 a{
     text-decoration: none;
     color: black;
+    cursor: pointer;
+}
+
+
+.error{
+    color: var(--error);
+}
+
+main {
+    margin: 1rem;
+}
+
+h3{
+    margin-block: 0.8rem;
+}
+
+ul{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin-block: 2.5rem;
+}
+img{
+    display: block;
+    border-radius: 0.5rem;
+}
+.film-liste{
+    display: flex;
+    gap: 1rem;
+}
+.film-info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.film-info {
+    max-width: 30rem;
+}
+.film-info p {
+    text-wrap: balance;
 }

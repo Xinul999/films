@@ -1,0 +1,7 @@
+:root{
+    --error: red;
+    --img-width: 19.375rem;        /*310px; */
+    --img-height: 26.25rem;       /*420px; */
+    --small-img-width : calc(var(--img-width)/2);
+    --small-img-height : calc(var(--img-height)/2);
+}
