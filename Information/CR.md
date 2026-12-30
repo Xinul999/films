@@ -44,11 +44,14 @@ src/
 
    Le fichier openapi.yaml à été repris du cours puis amélioré.
    Commande : npx @redocly/cli lint openapi.yaml.
-   Voir si il manque des erreurs a recuperer coté serveur 4XX, 5XX
-
+   
 4. Déterminer si l’application a besoin de gérer un état purement client (indépendant de l’état serveur) et commun à plusieurs vues/composants ; justifier à la suite le maintien ou la suppression de Pinia dans la nouvelle version de l’application.
-[A revoir]
- Dans l'application il n'y a pas besoin de gérer un état puremement client car il n'y a pas de données qui doivent être stockées localements comme par exemple les préférences utilisateur ou un pannier. Notre application ne gère pas les utilisateurs non plus juste une applications de gestion de films. On peut se passer de la librairie pinia.
+
+  [Si pas besoin de pinia Voir si TanStack ne fais pas du cache comme pinia si c'est le cas supprimer Pinia a reformuler.]
+
+  Vérifier dans la documentation de TanStackStore fais la meme chose.
+
+  TanStackStore fais la meme chose donc plus besoin de pinia !!!!
 
 5. Créer un nouveau projet Vue avec Vite et s’y placer ; y copier le fichier openapi.yaml et les fichiers source de l’application frontend pure disponible dans le cours.
    npm create vue@latest .
@@ -68,9 +71,9 @@ components:
   - FilmListe.vue    ← composant liste de films
   - Header.vue       ← composant de navigation
 router:
-  - index.ts          ← routes de l'application (Vue Router)
+  - index.ts          ← routes de l'application (Vue Router) (A modifier)
 sotres:
-  - films.ts          ← état global de l'application (Pinia)
+  - films.ts          ← état global de l'application (Pinia) (A supprimer)
 views:
   - AccueilView.vue      ← page d'accueil
   - CatalogueView.vue    ← page de catalogue de films (liste de liens)
