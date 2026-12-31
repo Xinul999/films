@@ -2,6 +2,7 @@
 import {computed} from 'vue';
 import { RouterLink } from 'vue-router';
 import {type Film, useGetFilms} from "@/api/generated/films.ts";
+import Bouton from "@/components/Bouton.vue";
 
 const propsId = defineProps<{ id: string }>();
 const { data: reponse, isPending } = useGetFilms();
@@ -12,6 +13,15 @@ const film = computed<Film | undefined>(() => {
   }
   return undefined;
 });
+
+const editer = () => {
+
+};
+
+const supprimer = () => {
+
+};
+
 </script>
 
 <template>
@@ -32,17 +42,30 @@ const film = computed<Film | undefined>(() => {
         <h3>Information</h3>
         <p>{{film.synopsis}}</p>
       </div>
+      <div class="container">
+        <Bouton nom="Editer" @action="editer" class="btn-edition"/>
+        <Bouton nom="Supprimer" @action="supprimer" class="btn-supression"/>
+      </div>
     </article>
 
     <p v-else>
       Film introuvable.
     </p>
 
-    <p class="retour-catalogue">
-      <RouterLink :to="{ name: 'catalogue' }">
-        Retour au catalogue
-      </RouterLink>
-    </p>
+    <div class="container">
+      <p class="retour-acceuil">
+        <RouterLink :to="{ name: 'accueil' }">
+          Retour à l'accueil
+        </RouterLink>
+      </p>
+      <p class="retour-catalogue">
+        <RouterLink :to="{ name: 'catalogue' }">
+          Retour au catalogue
+        </RouterLink>
+      </p>
+    </div>
+
+
   </section>
 </template>
 <style scoped>
@@ -57,15 +80,19 @@ img{
 .film-info {
   max-width: 60rem;
 }
-.retour-catalogue {
+.container {
+  display: flex;
+  justify-content: space-between;
   margin-block: 1rem;
 }
 
+.retour-acceuil a,
 .retour-catalogue a {
   position: relative;
   text-decoration: none;
 }
 
+.retour-acceuil a::after,
 .retour-catalogue a::after {
   content: '';
   position: absolute;
@@ -77,7 +104,23 @@ img{
   transition: width 450ms ease-in-out;
 }
 
+.retour-acceuil a:hover::after,
 .retour-catalogue a:hover::after {
   width: 100%;
+}
+
+.btn-supression,
+.btn-edition {
+  border-radius: 0.5rem;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.btn-supression {
+  background-color: yellow;
+}
+.btn-edition {
+  background-color: cornflowerblue;
 }
 </style>
