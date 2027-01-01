@@ -23,8 +23,10 @@ defineEmits<{
           </figure>
           <div class="film-info">
             <h2>{{ film.titre }}</h2>
-            <p>{{film.genre}}</p>
-            <p>{{film.annee}}</p>
+            <p>Genre: {{film.genre}}</p>
+            <p>Annee: {{film.annee}}</p>
+            <p>Durée : {{film.duree}}</p>
+            <p>Réalisateur : {{film.realisateur}}</p>
           </div>
         </div>
         <div class="film-info">

@@ -46,8 +46,14 @@ img{
     gap: 0.5rem;
 }
 .film-info {
-    max-width: 30rem;
+    max-width: 40rem;
 }
 .film-info p {
     text-wrap: balance;
+}
+
+.flex-container {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
 }

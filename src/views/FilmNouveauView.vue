@@ -5,7 +5,7 @@ import FilmAjout from '../components/FilmAjout.vue';
 
 const routeur = useRouter();
 
-function ajouter(donnees: any) {
+const ajouter = (donnees: any) => {
   // la méthode push() du routeur redirige vers une autre vue de l'application ;
   // ici, une fois l'ajout d'un film effectué, on renvoie directement l'utilisateur
   // vers le catalogue de films modifié, grâce à une route nommée
